@@ -1,6 +1,6 @@
 {
-  "//": "Mon Nov 30 2026 05:17:35 GMT+0000 (Coordinated Universal Time)",
-  "updateAt": 1796015855680,
+  "//": "Tue Dec 01 2026 13:11:58 GMT+0000 (Coordinated Universal Time)",
+  "updateAt": 1796130718071,
   "relationStats": [
     {
       "mid": 401315430,
@@ -13311,6 +13311,17 @@
       "fans_effect": null,
       "date": "2026-11-30",
       "ts": 1796015855680
+    },
+    {
+      "mid": 401315430,
+      "following": 90,
+      "whisper": 0,
+      "black": 0,
+      "follower": 1145781,
+      "fans_medal_toast": null,
+      "fans_effect": null,
+      "date": "2026-12-01",
+      "ts": 1796130718071
     }
   ]
 }
